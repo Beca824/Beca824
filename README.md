@@ -62,4 +62,4 @@ LinkedIn: https://www.linkedin.com/in/becky-afyai-ab66733b3
 
 ## Fun Fact
 
-When I'm not studying cybersecurity, you'll probably find me watching anime or playing basketball.
+When I'm not studying cybersecurity, you'll probably find me watching anime, reading novels or playing basketball.
