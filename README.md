@@ -58,6 +58,8 @@ Email: beckyafyai@gmail.com
 
 LinkedIn: https://www.linkedin.com/in/becky-afyai-ab66733b3
 
+Portfolio: https://becky-afyai.vercel.app
+
 ---
 
 ## Fun Fact
